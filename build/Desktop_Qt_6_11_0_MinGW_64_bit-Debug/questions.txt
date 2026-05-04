@@ -1,0 +1,3 @@
+What is the capital of Egypt?|Cairo|London|Paris|Rome|0
+What is 5 + 5?|10|15|20|25|0
+Which language is this?|Python|Java|C++ (Qt)|PHP|2
